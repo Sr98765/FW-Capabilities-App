@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sunthi\\OneDrive - ASSA ABLOY Group\\Desktop\\FW-Capabilities-App\\Firmware-Capabilities-App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB98DB6-6D4E-4745-A65B-3B94508599FA}|Firmware-Capabilities-App.csproj|c:\\users\\sunthi\\onedrive - assa abloy group\\desktop\\fw-capabilities-app\\firmware-capabilities-app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB98DB6-6D4E-4745-A65B-3B94508599FA}|Firmware-Capabilities-App.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB98DB6-6D4E-4745-A65B-3B94508599FA}|Firmware-Capabilities-App.csproj|c:\\users\\sunthi\\onedrive - assa abloy group\\desktop\\fw-capabilities-app\\firmware-capabilities-app\\firmware-capabilities-app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4DB98DB6-6D4E-4745-A65B-3B94508599FA}|Firmware-Capabilities-App.csproj|solutionrelative:firmware-capabilities-app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Firmware-Capabilities-App",
+              "DocumentMoniker": "C:\\Users\\sunthi\\OneDrive - ASSA ABLOY Group\\Desktop\\FW-Capabilities-App\\Firmware-Capabilities-App\\Firmware-Capabilities-App.csproj",
+              "RelativeDocumentMoniker": "Firmware-Capabilities-App.csproj",
+              "ToolTip": "C:\\Users\\sunthi\\OneDrive - ASSA ABLOY Group\\Desktop\\FW-Capabilities-App\\Firmware-Capabilities-App\\Firmware-Capabilities-App.csproj",
+              "RelativeToolTip": "Firmware-Capabilities-App.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-25T10:01:10.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sunthi\\OneDrive - ASSA ABLOY Group\\Desktop\\FW-Capabilities-App\\Firmware-Capabilities-App\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sunthi\\OneDrive - ASSA ABLOY Group\\Desktop\\FW-Capabilities-App\\Firmware-Capabilities-App\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:51:59.373Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
